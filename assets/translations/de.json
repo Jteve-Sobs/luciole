@@ -44,7 +44,7 @@
       "could-not-undo-batch-rename": "Stapelumbenennung konnte nicht rückgängig gemacht werden: {error}",
       "items-renamed": "{count} Eintrag umbenannt.",
       "items-renamed-plural": "{count} Einträge umbenannt.",
-      "renames-redone": "{count}  Umbenennung wiederholt.",
+      "renames-redone": "{count} Umbenennung wiederholt.",
       "renames-redone-plural": "{count} Umbenennungen wiederholt."
     }
   }
